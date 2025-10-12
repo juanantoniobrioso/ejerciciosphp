@@ -14,6 +14,31 @@ resultado.
 verificar si la variable tiene valor null.
 */
 
+//1
+$entero = 2;
+$flotante = 4.5;
+$cadena = "Hola";
+$booleano = true;
+var_dump($entero);
+var_dump($flotante);
+var_dump($cadena);
+var_dump($booleano);
+//2
+$persona = ["Nombre" => "Juan", "Edad" => 19, "Ciudad" => "Sevilla"];
+//3
+define("NOMBRE_CURSO", "Programación PHP");
+echo NOMBRE_CURSO;
+//4 Usamos un foreach para sumar 
+$numeros = [1, 2, 3];
+$suma = 0;
 
+foreach($numeros as $numero){
+    $suma += $numero;
+}
+echo $suma;
+//5
+$nulo = null;
 
+echo is_null($nulo);
+//Nos muestra en pantalla 1, lo que significa que sí es nulo
 ?>

@@ -14,9 +14,9 @@ demuestra que PHP es sensible a mayúsculas y minúsculas.
 $nombre ="Juan Antonio";
 //2 Mostramos en pantalla el mensaje "Hola mi nombre es" seguido de la variable $nombre
 echo "Hola, mi nombre es $nombre";
-//3 Declaramos la variable $pi que contiene el número 3.1416 y lo mostramos en pantalla
-$pi = 3.1416;
-echo $pi;
+//3 Declaramos la constante $pi que contiene el número 3.1416 y lo mostramos en pantalla
+define("pi", 3.1416);
+echo pi;
 //4 Creamos 2 variables iguales pero con mayusculas y minusculas cada uno
 $mayusculas = "PALABRA";
 $minusculas = "palabra";
