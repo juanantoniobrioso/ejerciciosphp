@@ -41,8 +41,6 @@ while($i<=100){
     $i++;
 }
 echo $num;
-//DA EL RESULTADO ESPERADO, PERO ALGO NO ME CUADRA, MIRARLO BIEN LUEGO O PREGUNTAR A XAVI
-
 echo "</br></br>";
 
 //4
